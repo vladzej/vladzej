@@ -27,3 +27,6 @@ $\color{#fdf5d1}\textsf{𝓋ladzej 𝒸eo}$
 $\color{#73a496}\textsf{ ྀི ͡◞  . 𝒹ni 𝔪𝔞𝔨𝔞𝔯𝔬𝔳 𝓎umes, 𝓈hippers, 𝒾rls, 𝓀ins ‿ノ ˙}$
 </p>
 <br clear="left"/>
+<p align="center">
+<img width="362" height="46" alt="Screenshot 2026-11-29 103145" src="https://github.com/user-attachments/assets/f818d82c-1202-4f63-95cd-53ec350c66de" />
+</p>
