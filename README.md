@@ -30,3 +30,6 @@ $\color{#73a496}\textsf{ ྀི ͡◞  . 𝒹ni 𝔪𝔞𝔨𝔞𝔯𝔬𝔳 �
 <p align="center">
 <img width="362" height="46" alt="Screenshot 2026-11-29 103145" src="https://github.com/user-attachments/assets/f818d82c-1202-4f63-95cd-53ec350c66de" />
 </p>
+<p align="center">
+<img width="453" height="36" alt="image" src="https://github.com/user-attachments/assets/85dc43de-8f5b-4c0b-a8a3-e73b71fc8cf6" />
+</p>
