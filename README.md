@@ -10,7 +10,7 @@
       <img alt="GRAPHIC (2)" width="85%" src="https://github.com/user-attachments/assets/1c90e021-13c2-4410-9025-2fcbbae27401" />
       <br /><br />
       <p align="center">
-        <a href="YOUR_WEBSITE_URL_1"><img alt="badge1" src="https://img.shields.io/badge/TEXT-000000?style=flat-square" /></a>
+        <a href="https://vladzej.straw.page"><img alt="badge1" src="https://img.shields.io/badge/STRAWPAGE-000000?style=flat-square" /></a>
         <a href="YOUR_WEBSITE_URL_2"><img alt="badge2" src="https://img.shields.io/badge/TEXT-000000?style=flat-square" /></a>
         <a href="YOUR_WEBSITE_URL_3"><img alt="badge3" src="https://img.shields.io/badge/TEXT-000000?style=flat-square" /></a>
       </p>
