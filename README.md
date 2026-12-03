@@ -35,7 +35,7 @@
       </p>
       <p>
        <p align="center">
-        $\color{#6e6e6e}\textsf{𝔩𝔦𝔣𝔢 𝔦𝔰 𝔶𝔬𝔲𝔯}$ $\color{#bfbfbf}\textsf{𝔭𝔲𝔫𝔦𝔰𝔥𝔪𝔢𝔫𝔱.”}$
+      $\color{#bfbfbf}\textsf{𝔩𝔦𝔣𝔢}$ $\color{#6e6e6e}\textsf{𝔦𝔰 𝔶𝔬𝔲𝔯}$ $\color{#bfbfbf}\textsf{𝔭𝔲𝔫𝔦𝔰𝔥𝔪𝔢𝔫𝔱.”}$
       </p>
         </sub>
       </p>
