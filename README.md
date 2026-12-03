@@ -25,6 +25,10 @@
           <p align="center">
           $\color{#bfbfbf}\textsf{ઇ   𝓂akarov¹    𓂅}$ $\color{#6e6e6e}\textsf{𝓀vifed²  ᵎᵎ ⬚   .  𐑞}$<br />
           </p>
+      <p>
+        <p align="center">
+        $\color{#6e6e6e}\textsf{꒡ ͝‎  𝒽e¹}$ $\color{#bfbfbf}\textsf{𝒾t²}$ $\color{#6e6e6e}\textsf{ 𝒶ny³   ͝‎ ꒡}$<br />
+      </p>
           text &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; text<br />
           text &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; text
         </sub>
