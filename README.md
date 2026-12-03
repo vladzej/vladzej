@@ -46,7 +46,7 @@
 <div align="center">
 
 <details>
-  <summary>$\color{#bfbfbf}\textsf{titles}$</summary>
+  <summary>$\color{#bfbfbf}\textsf{TITLES}$</summary>
   <br>
   <img width="453" height="36" alt="Untitled13_20261202202727" src="https://github.com/user-attachments/assets/aab93ff6-78cb-482c-8d3a-9881eded2e2a" />
   <br>
