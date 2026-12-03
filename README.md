@@ -45,7 +45,7 @@
 
 <p align="center">
   <details>
-    <summary>$\color{#39ff14}\textsf{click 4 blinky and random stufff}$</summary>
+    <summary>$\color{#bfbfbf}\textsf{awards}$</summary>
     <br>
     <img width="453" height="36" alt="Untitled13_20261202202727" src="https://github.com/user-attachments/assets/aab93ff6-78cb-482c-8d3a-9881eded2e2a" />
     <br>
