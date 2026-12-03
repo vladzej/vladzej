@@ -29,8 +29,14 @@
         <p align="center">
         $\color{#6e6e6e}\textsf{꒡ ͝‎  𝒽e¹}$ $\color{#bfbfbf}\textsf{𝒾t²}$ $\color{#6e6e6e}\textsf{ 𝒶ny³   ͝‎ ꒡}$<br />
       </p>
-          text &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; text<br />
-          text &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; text
+      <p>
+        <p align="center">
+        $\color{#bfbfbf}\textsf{“𝔶𝔬𝔲𝔯 𝔢𝔵𝔦𝔰𝔱𝔢𝔫𝔠𝔢}$ $\color{#6e6e6e}\textsf{𝔴𝔞𝔰}$ $\color{#bfbfbf}\textsf{𝔞 𝔠𝔯𝔦𝔪𝔢.}$<br />
+      </p>
+      <p>
+       <p align="center">
+        $\color{#6e6e6e}\textsf{𝔩𝔦𝔣𝔢 𝔦𝔰 𝔶𝔬𝔲𝔯}$ $\color{#bfbfbf}\textsf{𝔭𝔲𝔫𝔦𝔰𝔥𝔪𝔢𝔫𝔱.”}$
+      </p>
         </sub>
       </p>
     </td>
