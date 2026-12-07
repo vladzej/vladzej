@@ -11,6 +11,7 @@
       <br /><br />
       <p align="center">
         <a href="https://vladzej.straw.page"><img alt="badge1" src="https://img.shields.io/badge/STRAWPAGE-000000?style=flat-square" /></a>
+        <a href="https://colormytree.me/2026/01M96WV88ZESF5R5PHWE1S2QSG"><img alt="badge1" src="https://img.shields.io/badge/TREE-000000?style=flat-square" /></a>
         <a href="https://pronouns.cc/@kvifed"><img alt="badge2" src="https://img.shields.io/badge/PRONOUNS-000000?style=flat-square" /></a>
         <a href="https://guns.lol/kvifed"><img alt="badge3" src="https://img.shields.io/badge/GUNS-000000?style=flat-square" /></a>
       </p>
