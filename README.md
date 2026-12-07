@@ -49,11 +49,15 @@
 <details>
   <summary>$\color{#bfbfbf}\textsf{TITLES}$</summary>
   <br>
+  <p align="center">
   <img width="453" height="36" alt="Untitled13_20261202202727" src="https://github.com/user-attachments/assets/aab93ff6-78cb-482c-8d3a-9881eded2e2a" />
   <br>
+  <p align="center">
   <img width="362" height="46" alt="Untitled12_20261202202426" src="https://github.com/user-attachments/assets/535d7030-e6e9-4ddd-b985-2c073b60f14e" />
-
+  <br>
+  <p align="center">
   <img width="456" height="191" alt="Untitled17_20261207150859" src="https://github.com/user-attachments/assets/97615c8b-7f50-43b4-94b6-89c24655af71" />
+  <br>
 </details>
 
 </div>
