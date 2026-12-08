@@ -13,9 +13,8 @@
         <a href="https://vladzej.straw.page"><img alt="badge1" src="https://img.shields.io/badge/STRAWPAGE-000000?style=flat-square" /></a>
         <a href="https://colormytree.me/2026/01M96WV88ZESF5R5PHWE1S2QSG"><img alt="badge2" src="https://img.shields.io/badge/SIGN MY TREE-000000?style=flat-square" /></a>
         <a href="https://pronouns.cc/@kvifed"><img alt="badge3" src="https://img.shields.io/badge/PRONOUNS-000000?style=flat-square" /></a>
-        <a href="https://guns.lol/kvifed"><img alt="badge4" src="https://img.shields.io/badge/GUNS-000000?style=flat-square" /></a>
-        <a href="https://vladzej.atabook.org/"><img alt="badge5" src="https://img.shields.io/badge/ATABOOK-000000?style=flat-square" /></a>
-      </p>
+        <a href="https://guns.lol/kvifed"><img alt="badge4" src="https://img.shields.io/badge/GUNS-000000?style=flat-square" /></a> 
+        <a href="https://vladzej.atabook.org"><img alt="badge5" src="https://img.shields.io/badge/ATABOOK-000000?style=flat-square" /></a> </p>
     </td>
     <td align="center" width="50%">
       <img alt="TEXT" width="90%" src="https://github.com/user-attachments/assets/82e73789-7970-4662-b339-ead6b8c33ac7" />
