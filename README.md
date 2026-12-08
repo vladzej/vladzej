@@ -69,10 +69,10 @@
   <table>
     <tr>
       <td align="left">
-        $\color{#bfbfbf}\textsf{the}$ $\color{#bfbfbf}\textsf{makarov}$ <br />
-        $\color{#bfbfbf}\textsf{of}$ $\color{#bfbfbf}\textsf{ponytown !}$<br />
-        $\color{#bfbfbf}\textsf{〔ʚ.ຼ}$ <a href="https://github.com/pt-everypony">@pt-everypony</a> $\color{#bfbfbf}\textsf{...}$<br />
-        $\color{#bfbfbf}\textsf{〔ʚ.ຼ}$ <a href="https://github.com/PT-OF-CHRISTMAS">@pt-of-christmas</a> $\color{#bfbfbf}\textsf{...}$<br />
+        $\color{#bfbfbf}\textsf{𝓉he}$ $\color{#bfbfbf}\textsf{𝓂akarov}$ <br />
+        $\color{#bfbfbf}\textsf{𝑜f}$ $\color{#bfbfbf}\textsf{𝓅onytown !}$<br />
+        $\color{#bfbfbf}\textsf{〔ʚ.ຼ}$ <a href="https://github.com/pt-everypony">@pt-everypony</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
+        $\color{#bfbfbf}\textsf{〔ʚ.ຼ}$ <a href="https://github.com/PT-OF-CHRISTMAS">@pt-of-christmas</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
       </td>
       <td align="center">
         <img width="200" alt="makarov" src="https://github.com/user-attachments/assets/3cfaeb3b-9f8f-4a3e-a640-9c27323f19f3" />
