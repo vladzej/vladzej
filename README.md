@@ -68,7 +68,7 @@
 <div align="center">
   <table>
     <tr>
-      <td align="left">
+      <td align="center">
         $\color{#bfbfbf}\textsf{𝓉he}$ $\color{#bfbfbf}\textsf{𝓂akarov}$ <br />
         $\color{#bfbfbf}\textsf{𝑜f}$ $\color{#bfbfbf}\textsf{𝓅onytown !}$<br />
         $\color{#bfbfbf}\textsf{〔ʚ.ຼ}$ <a href="https://github.com/pt-everypony">@pt-everypony</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
