@@ -58,6 +58,10 @@
   <p align="center">
   <img width="456" height="191" alt="Untitled17_20261207150859" src="https://github.com/user-attachments/assets/97615c8b-7f50-43b4-94b6-89c24655af71" />
   <br>
+  <p align="center">
+  <img width="1032" height="77" alt="Untitled21_20261207193755" src="https://github.com/user-attachments/assets/aa504c50-1444-4a54-a73e-d190cee0ab39" />
+  <br>
+
 </details>
 
 </div>
