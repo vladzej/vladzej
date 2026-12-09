@@ -48,13 +48,22 @@
   <table>
     <tr>
       <td align="center">
-        $\color{#6e6e6e}\textsf{𝓉he}$ $\color{#bfbfbf}\textsf{𝓂akarov}$ <br />
+        $\color{#6e6e6e}\textsf{𝓉he}$ $\color{#bfbfbf}\textsf{𝓂akarov}$<br />
         $\color{#bfbfbf}\textsf{𝑜f}$ $\color{#6e6e6e}\textsf{𝓅onytown !}$<br />
         $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/pt-everypony">@pt-everypony</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
         $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/PT-OF-CHRISTMAS">@pt-of-christmas</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
       </td>
       <td align="center">
-        <img width="200" alt="makarov" src="https://github.com/user-attachments/assets/3cfaeb3b-9f8f-4a3e-a640-9c27323f19f3" />
+        <a href="YOUR_LINK_HERE">
+          <img width="200" alt="makarov" src="https://github.com/user-attachments/assets/3cfaeb3b-9f8f-4a3e-a640-9c27323f19f3" />
+        </a>
+        <br /><br />
+        <details>
+  <summary>$\color{#6e6e6e}\text{github's ive made}$</summary>
+  <br />
+
+  <a href="https://github.com/soapgaz">@soapgaz</a>
+</details>
       </td>
     </tr>
   </table>
