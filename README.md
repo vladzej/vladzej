@@ -80,6 +80,3 @@
 <p align="center">
 $\color{#bfbfbf}\textsf{my maka's dont hurt them plspls}$
 </p>
-<p align="center">
-$\color{#bfbfbf}\textsf{my maka's dont hurt them plspls}$
-</p>
