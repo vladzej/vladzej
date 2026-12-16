@@ -76,4 +76,6 @@
 <img width="188" height="208" alt="pony-town-◡◡ makarov - me , s-ata   🎄-dance-lie-ponyplush-4x" src="https://github.com/user-attachments/assets/1ad24c15-4068-49a3-9eb8-e4032e6b7620" />
 <img width="184" height="252" alt="pony-town-◡◡ makarov - me , s-ata   🎄-sneeze-ponyplush-4x" src="https://github.com/user-attachments/assets/a93d7685-4e2c-425c-992c-23f99aa3cce0" />
 </p>
-
+<p align="center">
+$\color{#bfbfbf}\textsf{my maka's dont hurt them plspls}$
+</p>
