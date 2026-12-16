@@ -1,3 +1,4 @@
+<img width="188" height="248" alt="pony-town-🎁&#39;d ◡◡ makarov - me , s-ata-kiss-lift-hoof-ponyplush-4x" src="https://github.com/user-attachments/assets/cd66a97f-87a6-42cc-aaa3-792ce0ef8d58" />
 <p align="center">
   <img alt="DIVIDER" src="https://github.com/user-attachments/assets/a5dc0f06-35d3-429d-8fe5-2f5a61581f9e" />
 </p>
@@ -75,6 +76,7 @@
 <p align="center">
 <img width="188" height="208" alt="pony-town-◡◡ makarov - me , s-ata   🎄-dance-lie-ponyplush-4x (2)" src="https://github.com/user-attachments/assets/1d5962bc-0a35-47f6-8a75-a80fc0901a74" />
 <img width="184" height="252" alt="pony-town-◡◡ makarov - me , s-ata   🎄-sneeze-ponyplush-4x (1)" src="https://github.com/user-attachments/assets/3579a789-62c7-4073-8064-502047be37c2" />
+  <img width="188" height="248" alt="pony-town-🎁&#39;d ◡◡ makarov - me , s-ata-kiss-lift-hoof-ponyplush-4x" src="https://github.com/user-attachments/assets/1fe67cea-c339-46d1-a01b-ffdf20863904" />
 </p>
 <p align="center">
 $\color{#bfbfbf}\textsf{my maka's dont hurt them plspls}$
