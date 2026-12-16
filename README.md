@@ -72,73 +72,14 @@
     </tr>
   </table>
 </div>
-
-
-
-def strip_edge_grey(input_path: str, output_path: str, tolerance: int = 12) -> None:
-    im = Image.open(input_path)
-    first_rgba = im.convert("RGBA")
-    w, h = first_rgba.size
-
-  bg_colors = list({
-        first_rgba.getpixel((0, 0))[:3],
-        first_rgba.getpixel((w - 1, 0))[:3],
-        first_rgba.getpixel((0, h - 1))[:3],
-        first_rgba.getpixel((w - 1, h - 1))[:3],
-    })
-
-  def near_bg(rgb: tuple[int, int, int]) -> bool:
-        return any(
-            abs(rgb[0] - c[0]) <= tolerance
-            and abs(rgb[1] - c[1]) <= tolerance
-            and abs(rgb[2] - c[2]) <= tolerance
-            for c in bg_colors
-        )
-
-  frames = []
-    durations = []
-
-   for frame in ImageSequence.Iterator(im):
-        rgba = frame.convert("RGBA")
-        fw, fh = rgba.size
-        px = rgba.load()
-
-  visited = set()
-        stack = [(x, 0) for x in range(fw)] + [(x, fh - 1) for x in range(fw)] + [
-            (0, y) for y in range(fh)
-        ] + [(fw - 1, y) for y in range(fh)]
-
-   while stack:
-            x, y = stack.pop()
-            if (x, y) in visited or not (0 <= x < fw and 0 <= y < fh):
-                continue
-            visited.add((x, y))
-            r, g, b, a = px[x, y]
-            if a == 0 or near_bg((r, g, b)):
-                px[x, y] = (0, 0, 0, 0)
-                stack.extend([(x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)])
-
-  alpha = rgba.getchannel("A")
-        p_frame = rgba.convert("RGB").quantize(colors=255, method=Image.Quantize.FASTOCTREE)
-        p_frame = p_frame.point(lambda idx: idx if idx < 255 else 254)
-        mask = Image.eval(alpha, lambda a: 255 if a <= 128 else 0)
-        p_frame.paste(255, mask)
-
-   frames.append(p_frame)
-        durations.append(frame.info.get("duration", 100))
-
-frames[0].save(
-        output_path,
-        save_all=True,
-        append_images=frames[1:],
-        duration=durations,
-        loop=im.info.get("loop", 0),
-        transparency=255,
-        disposal=2,
-    )
-
-strip_edge_grey("dance.gif", "dance_clean.gif", tolerance=12)
-strip_edge_grey("sneeze.gif", "sneeze_clean.gif", tolerance=12)
+ <p align="center">
+<img width="188" height="208" alt="pony-town-◡◡ makarov - me , s-ata   🎄-dance-lie-ponyplush-4x (2)" src="https://github.com/user-attachments/assets/1d5962bc-0a35-47f6-8a75-a80fc0901a74" />
+<img width="184" height="252" alt="pony-town-◡◡ makarov - me , s-ata   🎄-sneeze-ponyplush-4x (1)" src="https://github.com/user-attachments/assets/3579a789-62c7-4073-8064-502047be37c2" />
+  <img width="188" height="248" alt="pony-town-🎁&#39;d ◡◡ makarov - me , s-ata-kiss-lift-hoof-ponyplush-4x" src="https://github.com/user-attachments/assets/1fe67cea-c339-46d1-a01b-ffdf20863904" />
+</p>
+<p align="center">
+$\color{#bfbfbf}\textsf{my maka's dont hurt them plspls}$
+</p>
 <p align="center">
 $\color{#bfbfbf}\textsf{my maka's dont hurt them plspls}$
 </p>
