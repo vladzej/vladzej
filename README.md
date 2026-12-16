@@ -1,4 +1,4 @@
-<img width="188" height="248" alt="pony-town-🎁&#39;d ◡◡ makarov - me , s-ata-kiss-lift-hoof-ponyplush-4x" src="https://github.com/user-attachments/assets/cd66a97f-87a6-42cc-aaa3-792ce0ef8d58" />
+
 <p align="center">
   <img alt="DIVIDER" src="https://github.com/user-attachments/assets/a5dc0f06-35d3-429d-8fe5-2f5a61581f9e" />
 </p>
