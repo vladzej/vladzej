@@ -72,6 +72,8 @@
     </tr>
   </table>
 </div>
+ <summary>$\color{#6e6e6e}\text{my makarov's}$</summary>
+  <br />
  <p align="center">
 <img width="188" height="208" alt="pony-town-◡◡ makarov - me , s-ata   🎄-dance-lie-ponyplush-4x (2)" src="https://github.com/user-attachments/assets/1d5962bc-0a35-47f6-8a75-a80fc0901a74" />
 <img width="184" height="252" alt="pony-town-◡◡ makarov - me , s-ata   🎄-sneeze-ponyplush-4x (1)" src="https://github.com/user-attachments/assets/3579a789-62c7-4073-8064-502047be37c2" />
@@ -80,3 +82,4 @@
 <p align="center">
 $\color{#bfbfbf}\textsf{my maka's dont hurt them plspls}$
 </p>
+</details>
