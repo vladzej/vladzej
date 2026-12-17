@@ -75,7 +75,7 @@
 
 <p align="center">
 <details>
-  <summary>$\color{#bfbfbf}\text{my maka's}$</summary>
+  <summary style="text-align: center; cursor: pointer;"><b>my maka's</b> (3 animations)</summary>
 </p>
   <p align="center">
     <img width="188" height="248" src="https://github.com/user-attachments/assets/898224e9-3979-4b0d-a83f-22c611d150f8" />
