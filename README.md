@@ -74,13 +74,10 @@
 </div>
    
 <details>
+<p align="center">
   <summary><b>my maka's</b></summary>
+</p>
 
-  <ul>
-    <li><b>GIF 1 maka1</b> (<code>188×248</code>): makarovkiss.</li>
-    <li><b>GIF 2 maka2</b> (<code>188×208</code>): makarovdancelay.</li>
-    <li><b>GIF 3 maka3</b> (<code>184×252</code>): makarovsneeze.</li>
-  </ul>
 
   <p align="center">
     <img width="188" height="248" src="https://github.com/user-attachments/assets/898224e9-3979-4b0d-a83f-22c611d150f8" />
