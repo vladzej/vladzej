@@ -73,17 +73,10 @@
   </table>
 </div>
 
+<p align="center">
 <details>
-  <summary style="text-align: center; color: #bfbfbf; cursor: pointer;">
-    <font color="#bfbfbf"><b>my maka's</b> (3 animations)</font>
-  </summary>
-
-  <ul style="color: #bfbfbf;">
-    <li><b>GIF 1 maka1</b> (<code>188×248</code>): makarovkiss.</li>
-    <li><b>GIF 2 maka2</b> (<code>188×208</code>): makarovdancelay.</li>
-    <li><b>GIF 3 maka3</b> (<code>184×252</code>): makarovsneeze.</li>
-  </ul>
-
+  <summary>$\color{#bfbfbf}\text{my maka's}$</summary>
+</p>
   <p align="center">
     <img width="188" height="248" src="https://github.com/user-attachments/assets/898224e9-3979-4b0d-a83f-22c611d150f8" />
     <img width="188" height="208" src="https://github.com/user-attachments/assets/509424b8-a60d-4c5a-8d11-8f3b29729561" />
