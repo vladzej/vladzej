@@ -72,9 +72,8 @@
     </tr>
   </table>
 </div>
-   
+ <p align="center">  
 <details>
-<p align="center">
   <summary><b>my maka's</b></summary>
 </p>
 
