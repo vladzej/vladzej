@@ -72,14 +72,19 @@
     </tr>
   </table>
 </div>
- <summary>$\color{#6e6e6e}\text{my makarov's}$</summary>
-  <br />
- <p align="center">
-<img width="188" height="208" alt="pony-town-◡◡ makarov - me , s-ata   🎄-dance-lie-ponyplush-4x (2)" src="https://github.com/user-attachments/assets/1d5962bc-0a35-47f6-8a75-a80fc0901a74" />
-<img width="184" height="252" alt="pony-town-◡◡ makarov - me , s-ata   🎄-sneeze-ponyplush-4x (1)" src="https://github.com/user-attachments/assets/3579a789-62c7-4073-8064-502047be37c2" />
-  <img width="188" height="248" alt="pony-town-🎁&#39;d ◡◡ makarov - me , s-ata-kiss-lift-hoof-ponyplush-4x" src="https://github.com/user-attachments/assets/1fe67cea-c339-46d1-a01b-ffdf20863904" />
-</p>
-<p align="center">
-$\color{#bfbfbf}\textsf{my maka's dont hurt them plspls}$
-</p>
+ <details>
+   
+  <summary><b>my maka's</b> (3 animations)</summary>
+
+  <ul>
+    <li><b>GIF 1 maka1</b> (<code>WIDTH×HEIGHT</code>): makarovkiss.</li>
+    <li><b>GIF 2 maka2</b> (<code>WIDTH×HEIGHT</code>): makarovdancelay.</li>
+    <li><b>GIF 3 maka3</b> (<code>WIDTH×HEIGHT</code>): makarovsneeze.</li>
+  </ul>
+
+  <p align="center">
+    <img width="188" height="208" alt="GIF 1 alt text" src="<img width="188" height="248" alt="pony-town-🎁&#39;d ◡◡ makarov - me , s-ata-kiss-lift-hoof-ponyplush-4x" src="https://github.com/user-attachments/assets/898224e9-3979-4b0d-a83f-22c611d150f8" />
+    <img width="184" height="252" alt="GIF 2 alt text" src="<img width="188" height="208" alt="pony-town-◡◡ makarov - me , s-ata   🎄-dance-lie-ponyplush-4x (2)" src="https://github.com/user-attachments/assets/509424b8-a60d-4c5a-8d11-8f3b29729561" />
+    <img width="180" height="180" alt="GIF 3 alt text" src="<img width="184" height="252" alt="pony-town-◡◡ makarov - me , s-ata   🎄-sneeze-ponyplush-4x" src="https://github.com/user-attachments/assets/e0c5ea62-72c4-4e50-b0e9-ae06fbf642a0" />
+  </p>
 </details>
