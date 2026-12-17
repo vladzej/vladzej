@@ -73,8 +73,10 @@
   </table>
 </div>
 
- <details>
-  <summary><b>my maka's</b> (3 animations)</summary>
+<details>
+  <summary style="text-align: center; color: #bfbfbf;">
+    <font color="#bfbfbf"><b>my maka's</b> (3 animations)</font>
+  </summary>
 
   <ul>
     <li><b>GIF 1 maka1</b> (<code>188×248</code>): makarovkiss.</li>
