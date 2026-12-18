@@ -88,9 +88,9 @@
   </p>
 </details>
 <p align="center">
- <p align="center">
   <img src="https://komarev.com/ghpvc/?username=vladzej&label=%E2%82%8D%E1%90%A3.%20%20%CC%AB%20%20.%E1%90%A3%E2%82%8E&color=bfbfbf&style=for-the-badge" alt="Profile views" />
 </p>
+
 <div align="center">
   <details>
     <summary>$\color{#6e6e6e}\text{friends}$</summary>
