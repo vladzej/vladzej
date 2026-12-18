@@ -86,5 +86,5 @@
   </p>
 </details>
 <p align="center">
-  <img src="https://count.getloli.com/@vladzej?name=vladzej&theme=moebooru" alt="Profile views" />
+  <img src="https://count.getloli.com/@vladzej?name=vladzej&theme=gelbooru" alt="Profile views" />
 </p>
