@@ -85,3 +85,4 @@
      $\color{#6e6e6e}\textsf{dont feed the makas dont hurt the makas plspls}$
   </p>
 </details>
+![Profile views](https://count.getloli.com/@vladzej?name=meow&theme=gelbooru)
