@@ -95,7 +95,5 @@
 <details>
   <summary>$\color{#6e6e6e}\text{friends}$</summary>
 </td>
-<img width="566" height="248" alt="Screenshot 2026-12-18 155701" src="https://github.com/user-attachments/assets/0b4cac19-402f-4ee4-83e1-24af29d60a78" />
-<img width="333" height="358" alt="Screenshot 2026-12-18 160255" src="https://github.com/user-attachments/assets/2874586d-3ccf-4e72-8fbe-6985cd621aec" />
-<img width="1033" height="682" alt="Screenshot 2026-12-18 160616" src="https://github.com/user-attachments/assets/dca7bbf3-a786-4c97-a523-ea030221bece" />
-
+<img width="736" height="736" alt="Untitled180_20261218171026" src="https://github.com/user-attachments/assets/64dea5f2-ea7d-438e-ae97-91e94d4eee9f" />
+</details>
