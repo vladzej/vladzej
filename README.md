@@ -86,5 +86,5 @@
   </p>
 </details>
 <p align="center">
-  <img src="https://count.getloli.com/@vladzej?name=vladzej&theme=gelbooru" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=vladzej&label=₍^. .^₎&color=d4a373&style=for-the-badge" alt="Profile views" />
 </p>
