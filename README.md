@@ -86,5 +86,6 @@
   </p>
 </details>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vladzej&label=%E0%A9%AE%E2%82%8D+%C2%B4+%E0%B3%A8+%60%E2%82%8E%E0%A6%85&color=bfbfbf&style=for-the-badge" alt="Profile views" />
+ <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vladzej&label=%E2%82%8D%E1%90%A3.%20%20%CC%AB%20%20.%E1%90%A3%E2%82%8E&color=bfbfbf&style=for-the-badge" alt="Profile views" />
 </p>
