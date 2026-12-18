@@ -95,6 +95,6 @@
   <details>
     <summary>$\color{#6e6e6e}\text{friends}$</summary>
     <br />
-    <img width="736" height="736" alt="Untitled180_20261218171026" src="https://github.com/user-attachments/assets/64dea5f2-ea7d-438e-ae97-91e94d4eee9f" />
+    <img width="736" height="736" alt="Untitled180_20261218171026" src="https://github.com/user-attachments/assets/9e42d603-a983-4e6e-8658-0df9b0180778" />
   </details>
 </div>
