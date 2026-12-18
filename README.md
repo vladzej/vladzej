@@ -91,9 +91,10 @@
  <p align="center">
   <img src="https://komarev.com/ghpvc/?username=vladzej&label=%E2%82%8D%E1%90%A3.%20%20%CC%AB%20%20.%E1%90%A3%E2%82%8E&color=bfbfbf&style=for-the-badge" alt="Profile views" />
 </p>
-<td align="center">
-<details>
-  <summary>$\color{#6e6e6e}\text{friends}$</summary>
-</td>
-<img width="736" height="736" alt="Untitled180_20261218171026" src="https://github.com/user-attachments/assets/64dea5f2-ea7d-438e-ae97-91e94d4eee9f" />
-</details>
+<div align="center">
+  <details>
+    <summary>$\color{#6e6e6e}\text{friends}$</summary>
+    <br />
+    <img width="736" height="736" alt="Untitled180_20261218171026" src="https://github.com/user-attachments/assets/64dea5f2-ea7d-438e-ae97-91e94d4eee9f" />
+  </details>
+</div>
