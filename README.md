@@ -60,11 +60,12 @@
         $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/Bunny-town">@bunny-town</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
       </td>
       <td align="center">
+<td align="center">
   <a href="<img width="736" height="736" alt="Untitled180_20261218171026" src="https://github.com/user-attachments/assets/279a0be5-d10d-4bb6-b2bf-35871c49165d" />
-    <img width="736" height="736" alt="friends" src="https://github.com/user-attachments/assets/253296b0-9ba2-4ce7-bebb-feb567f3ba79" />
+    <img width="300" alt="friends" src="https://github.com/user-attachments/assets/253296b0-9ba2-4ce7-bebb-feb567f3ba79" />
   </a>
 </a>
-        </a>
+</a>
         <br /><br />
         <details>
   <summary>$\color{#6e6e6e}\text{github's ive made}$</summary>
