@@ -55,7 +55,8 @@
         $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/PT-OF-CHRISTMAS">@pt-of-christmas</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
         $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/PonyTown-collective">@ponytown-collective</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
         $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/THE-TEMPIST">@the-tempist</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
-         $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/pt-fandom">@pt-fandom</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
+        $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/pt-fandom">@pt-fandom</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
+        $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/Bunny-town">@bunny-town</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
       </td>
       <td align="center">
         <a href="YOUR_LINK_HERE">
