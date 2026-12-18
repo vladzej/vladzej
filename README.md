@@ -61,7 +61,7 @@
       </td>
       <td align="center">
         <a href="YOUR_LINK_HERE">
-          <img width="200" alt="makarov" src="https://github.com/user-attachments/assets/3cfaeb3b-9f8f-4a3e-a640-9c27323f19f3" />
+          <img width="736" height="736" alt="friends" src="https://github.com/user-attachments/assets/253296b0-9ba2-4ce7-bebb-feb567f3ba79" />
         </a>
         <br /><br />
         <details>
@@ -89,7 +89,4 @@
 </details>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=vladzej&label=%E2%82%8D%E1%90%A3.%20%20%CC%AB%20%20.%E1%90%A3%E2%82%8E&color=bfbfbf&style=for-the-badge" alt="Profile views" />
-</p>
-<p align="center">
-<img width="736" height="736" alt="Untitled180_20261218171026" src="https://github.com/user-attachments/assets/253296b0-9ba2-4ce7-bebb-feb567f3ba79" />
 </p>
