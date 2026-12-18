@@ -61,7 +61,8 @@
       </td>
       <td align="center">
         <a href="YOUR_LINK_HERE">
-          <img width="736" height="736" alt="friends" src="https://github.com/user-attachments/assets/253296b0-9ba2-4ce7-bebb-feb567f3ba79" />
+  <img width="736" height="736" alt="friends" src="https://github.com/user-attachments/assets/253296b0-9ba2-4ce7-bebb-feb567f3ba79" />
+</a>
         </a>
         <br /><br />
         <details>
