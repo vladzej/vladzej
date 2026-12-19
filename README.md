@@ -72,7 +72,7 @@
   <br />
 
   <a href="https://github.com/soapgaz">@soapgaz</a>
-<a href="https://github.com/comfyclothess">@comfyslothess</a>
+<a href="https://github.com/comfyclothess">@comfyclothess</a>
 </details>
       </td>
     </tr>
