@@ -1,5 +1,3 @@
-<img width="168" height="200" alt="pony-town-◡◡ makarov , me - s-ata   🎄-dance-sit-4x" src="https://github.com/user-attachments/assets/478c5d4a-2cfc-4e7b-bcca-5c493620ba86" />
-
 <p align="center">
   <img alt="DIVIDER" src="https://github.com/user-attachments/assets/a5dc0f06-35d3-429d-8fe5-2f5a61581f9e" />
 </p>
