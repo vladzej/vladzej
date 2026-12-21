@@ -86,7 +86,7 @@
     <img width="188" height="208" src="https://github.com/user-attachments/assets/509424b8-a60d-4c5a-8d11-8f3b29729561" />
     <img width="184" height="252" src="https://github.com/user-attachments/assets/e0c5ea62-72c4-4e50-b0e9-ae06fbf642a0" />
     <img width="168" height="200" alt="pony-town-◡◡ makarov , me - s-ata   🎄-dance-sit-4x" src="https://github.com/user-attachments/assets/61ee96c1-eb18-43c9-8052-a5c88df80995" />
-     $\color{#6e6e6e}\textsf{dont feed the makas dont hurt the makas plspls}$
+     $\color{#6e6e6e}\textsf{dont feed the makas dont hurt the makas do NOT tap on the glass do NOT let the makas out plspls}$
   </p>
 </details>
 <p align="center">
