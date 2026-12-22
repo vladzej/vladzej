@@ -1,5 +1,5 @@
 <p align="center">
-  $\color{#6e6e6e}\textsf{DNI MAKAROV MW3-MW4, KINS,YUMES, SHIPPERS, C-LINKS, SKINS, IRLS ESPECIALLY YUMES MY GOD RESPECT A DNI}$
+  $\color{#6e6e6e}\textsf{DNI MAKAROV MW3-MW4, KINS, YUMES, SHIPPERS, C-LINKS, SKINS, IRLS ESPECIALLY YUMES MY GOD RESPECT A DNI}$
 <p align="center">
   <img alt="DIVIDER" src="https://github.com/user-attachments/assets/a5dc0f06-35d3-429d-8fe5-2f5a61581f9e" />
 </p>
