@@ -21,7 +21,7 @@
       <br /><br />
       <p>
       <p align="center">
-        $\color{#6e6e6e}\textsf{ ྀི ͡◞  . 𝒹ni 𝔪𝔞𝔨𝔞𝔯𝔬𝔳}$ $\color{#bfbfbf}\textsf{𝓎umes, 𝓈hippers, 𝒾rls, 𝓀ins ‿ノ ˙}$<br />
+        $\color{#6e6e6e}\textsf{ ྀི ͡◞  . 𝒹ni 𝔪𝔞𝔨𝔞𝔯𝔬𝔳}$ $\color{#bfbfbf}\textsf{𝓎umes, 𝓈hippers, 𝒾rls, 𝓀ins, 𝓈kins ‿ノ ˙}$<br />
           <p>
           <p align="center">
           $\color{#bfbfbf}\textsf{ઇ   𝓂akarov¹    𓂅}$ $\color{#6e6e6e}\textsf{𝓀vifed²  ᵎᵎ ⬚   .  𐑞}$<br />
