@@ -33,7 +33,7 @@
           </p>
       <p>
         <p align="center">
-        $\color{#6e6e6e}\textsf{꒡ ͝‎  𝒽e}$ $\color{#bfbfbf}\textsf{𝒾t}$ $\color{#6e6e6e}\textsf{ NO they/them.   ͝‎ ꒡}$<br />
+        $\color{#6e6e6e}\textsf{꒡ ͝‎  𝒽e}$ $\color{#bfbfbf}\textsf{𝒾t}$ $\color{#6e6e6e}\textsf{she. NO they/them.   ͝‎ ꒡}$<br />
       </p>
       <p>
         <p align="center">
