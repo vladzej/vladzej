@@ -25,9 +25,6 @@
       <img alt="TEXT" width="90%" src="https://github.com/user-attachments/assets/82e73789-7970-4662-b339-ead6b8c33ac7" />
       <br /><br />
       <p>
-      <p align="center">
-        $\color{#6e6e6e}\textsf{ ྀི ͡◞  . 𝒹ni 𝔪𝔞𝔨𝔞𝔯𝔬𝔳}$ $\color{#bfbfbf}\textsf{𝓎umes, 𝓈hippers, 𝒾rls, 𝓀ins, 𝓈kins ‿ノ ˙}$<br />
-          <p>
           <p align="center">
           $\color{#bfbfbf}\textsf{ઇ   𝓂akarov    𓂅}$ $\color{#6e6e6e}\textsf{  ᵎᵎ ⬚   .  𐑞}$<br />
           </p>
