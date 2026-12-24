@@ -2,7 +2,7 @@
   $\color{#6e6e6e}\textsf{DNI MAKAROV MW3-MW4, KINS, YUMES, SHIPPERS, C-LINKS, SKINS, IRLS ESPECIALLY YUMES MY GOD RESPECT A DNI}$
 <p align="center">
   <p align="center">
-  $\color{#bfbfbf}\textsf{IWC cod yumes, DNI simon riley , makarov yumes}$
+  $\color{#bfbfbf}\textsf{IWC cod yumes. DO NOT TALK TO ME ABOUT YOUR "YUME". YOU WILL BE BLOCKED.}$
 <p align="center">
   <img alt="DIVIDER" src="https://github.com/user-attachments/assets/a5dc0f06-35d3-429d-8fe5-2f5a61581f9e" />
 </p>
