@@ -26,7 +26,7 @@
       <br /><br />
       <p>
           <p align="center">
-          $\color{#bfbfbf}\textsf{ઇ   makarov    𓂅}$ $\color{#6e6e6e}\textsf{  ᵎᵎ ⬚ 14  .  𐑞}$<br />
+          $\color{#bfbfbf}\textsf{ઇ   makarov   }$ $\color{#6e6e6e}\textsf{  ᵎᵎ ⬚ 14  . c+h 𐑞}$<br />
           </p>
       <p>
         <p align="center">
