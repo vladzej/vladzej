@@ -53,7 +53,6 @@
         $\color{#6e6e6e}\textsf{𝓉he}$ $\color{#bfbfbf}\textsf{𝓂akarov}$<br />
         $\color{#bfbfbf}\textsf{𝑜f}$ $\color{#6e6e6e}\textsf{𝓅onytown !}$<br />
         $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/pt-everypony">@pt-everypony</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
-        $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/PT-OF-CHRISTMAS">@pt-of-christmas</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
         $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/PonyTown-collective">@ponytown-collective</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
         $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/THE-TEMPIST">@the-tempist</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
         $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/pt-fandom">@pt-fandom</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
