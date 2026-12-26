@@ -97,3 +97,6 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=vladzej&label=%E2%82%8D%E1%90%A3.%20%20%CC%AB%20%20.%E1%90%A3%E2%82%8E&color=bfbfbf&style=for-the-badge" alt="Profile views" />
 </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vladzej&label=%20%28%5E%E2%80%BFi%5E%29%20bites%20.%20&color=a6b0a6&style=flat" alt="Profile views" />
+</p>
