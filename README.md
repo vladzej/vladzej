@@ -1,14 +1,12 @@
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vladzej&label=%E2%8C%96%20the%20inner%20circle.&color=950b11&style=flat" alt="Profile views" />
-</p>
-
-<p align="center">
   $\color{#6e6e6e}\textsf{DNI MAKAROV MW3-MW4, KINS, YUMES, SHIPPERS, C-LINKS, SKINS, IRLS ESPECIALLY YUMES MY GOD RESPECT A DNI}$
 <p align="center">
   <p align="center">
   $\color{#bfbfbf}\textsf{IWC cod yumes. DO NOT TALK TO ME ABOUT YOUR "YUME". YOU WILL BE BLOCKED.}$
-
-<img width="1500" height="500" alt="ezgif com-gif-maker" src="https://github.com/user-attachments/assets/99506d17-fac7-43f6-9528-e5bda4a98a89" />
+    
+<p align="center">
+  <img alt="ezgif com-gif-maker" width="1500" src="https://github.com/user-attachments/assets/99506d17-fac7-43f6-9528-e5bda4a98a89" />
+</p>
 
 
 <br /><br />
