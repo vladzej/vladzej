@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%8C%96%20the%20inner%20circle.-views-950b11?style=flat&labelColor=bfe1f0&color=950b11" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=vladzej&label=%E2%8C%96%20the%20inner%20circle.&color=950b11&style=flat" alt="Profile views" />
 </p>
 
 <p align="center">
