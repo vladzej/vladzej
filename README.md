@@ -7,9 +7,9 @@
 <p align="center">
   <p align="center">
   $\color{#bfbfbf}\textsf{IWC cod yumes. DO NOT TALK TO ME ABOUT YOUR "YUME". YOU WILL BE BLOCKED.}$
-<p align="center">
-  <img alt="DIVIDER" src="https://github.com/user-attachments/assets/a5dc0f06-35d3-429d-8fe5-2f5a61581f9e" />
-</p>
+
+<img width="1500" height="500" alt="ezgif com-gif-maker" src="https://github.com/user-attachments/assets/99506d17-fac7-43f6-9528-e5bda4a98a89" />
+
 
 <br /><br />
 
@@ -81,19 +81,3 @@
     </tr>
   </table>
 </div>
-
-<td align="center">
-<details>
-  <summary>$\color{#6e6e6e}\text{my maka's}$</summary>
-</td>
-  <p align="center">
-    <img width="188" height="248" src="https://github.com/user-attachments/assets/898224e9-3979-4b0d-a83f-22c611d150f8" />
-    <img width="188" height="208" src="https://github.com/user-attachments/assets/509424b8-a60d-4c5a-8d11-8f3b29729561" />
-    <img width="184" height="252" src="https://github.com/user-attachments/assets/e0c5ea62-72c4-4e50-b0e9-ae06fbf642a0" />
-    <img width="168" height="228" alt="pony-town-◡◡ makarov , me - s-ata   🎄-dance-sit-ponyplush-4x" src="https://github.com/user-attachments/assets/9ce69b0c-1e66-44a1-accb-cca3dea517fa" />
-    <img width="208" height="196" alt="pony-town-◡◡ makarov , me - s-ata   🎄-dance-4-4x" src="https://github.com/user-attachments/assets/9d1c132b-bae9-46d1-983e-51ded37b37b7" />
-    <img width="176" height="252" alt="pony-town-🎁&#39;d ◡◡ makarov - me , s-ata-dance-3-ponyplush-4x" src="https://github.com/user-attachments/assets/1297486f-092c-4faa-af5e-ca1dce2d0cae" />
-     $\color{#6e6e6e}\textsf{dont feed the makas dont hurt the makas do NOT tap on the glass do NOT let the makas out plspls.}$
-  </p>
-  $\color{#bfbfbf}\textsf{i love ALL of my maka's so much, especially the ones gifted to me!!!♡ ♡ ♡}$
-</details>
