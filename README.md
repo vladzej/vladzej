@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vladzej&label=%E2%8C%96%20the%20inner%20circle.&color=a6b0a6&style=flat" alt="Profile views" />
+</p>
 
 <p align="center">
   $\color{#6e6e6e}\textsf{DNI MAKAROV MW3-MW4, KINS, YUMES, SHIPPERS, C-LINKS, SKINS, IRLS ESPECIALLY YUMES MY GOD RESPECT A DNI}$
@@ -94,9 +97,3 @@
   </p>
   $\color{#bfbfbf}\textsf{i love ALL of my maka's so much, especially the ones gifted to me!!!♡ ♡ ♡}$
 </details>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vladzej&label=%E2%82%8D%E1%90%A3.%20%20%CC%AB%20%20.%E1%90%A3%E2%82%8E&color=bfbfbf&style=for-the-badge" alt="Profile views" />
-</p>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vladzej&label=%E2%8C%96%20the%20inner%20circle.&color=a6b0a6&style=flat" alt="Profile views" />
-</p>
