@@ -89,7 +89,8 @@
     <img width="184" height="252" src="https://github.com/user-attachments/assets/e0c5ea62-72c4-4e50-b0e9-ae06fbf642a0" />
     <img width="168" height="228" alt="pony-town-◡◡ makarov , me - s-ata   🎄-dance-sit-ponyplush-4x" src="https://github.com/user-attachments/assets/9ce69b0c-1e66-44a1-accb-cca3dea517fa" />
     <img width="208" height="196" alt="pony-town-◡◡ makarov , me - s-ata   🎄-dance-4-4x" src="https://github.com/user-attachments/assets/9d1c132b-bae9-46d1-983e-51ded37b37b7" />
-     $\color{#6e6e6e}\textsf{dont feed the makas dont hurt the makas do NOT tap on the glass do NOT let the makas out plspls}$
+    <img width="176" height="252" alt="pony-town-🎁&#39;d ◡◡ makarov - me , s-ata-dance-3-ponyplush-4x" src="https://github.com/user-attachments/assets/1297486f-092c-4faa-af5e-ca1dce2d0cae" />
+     $\color{#6e6e6e}\textsf{dont feed the makas dont hurt the makas do NOT tap on the glass do NOT let the makas out plspls. i love ALL of my maka's so much, especially the ones gifted to me!!!♡ ♡ ♡}$
   </p>
 </details>
 <p align="center">
