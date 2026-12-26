@@ -79,7 +79,3 @@
     </tr>
   </table>
 </div>
-
-<p align="center">
-  <img src="./spotify-status.svg" alt="Offline on Spotify" width="520" />
-</p>
