@@ -28,6 +28,7 @@
         $\color{#b78e99}\text{he , it , she ᛝ any terms , no they them}$
           <br>
         $\color{#b78e99}\text{intj-t , unstable}$
+          <br>
           $\color{#b78e99}\text{makarov irl , c-link}$
           <br>
         </p>
