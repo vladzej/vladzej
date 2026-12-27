@@ -42,13 +42,18 @@
       </details>
       <details>
   <summary>$\color{#b0444a}\text{awards}$
-  <p>
-    <span style="color: #b78e99;">pt-everypony</span><br>
-    <span style="color: #b0444a;">ponytown-collective</span><br>
-    <span style="color: #8c0d14;">the-tempist</span><br>
-    <span style="color: #5f1321;">pt-fandom</span><br>
-    <span style="color: #8c0d14;">bunny-town</span><br>
-    <span style="color: #b0444a;">liminal-titles</span>
+    <p>
+  $\color{#b78e99}\text{pt-everypony}$
+      <br>
+  $\color{#b0444a}\text{ponytown-collective}$
+      <br>
+  $\color{#8c0d14}\text{the-tempist}$
+      <br>
+  $\color{#5f1321}\text{pt-fandom}$
+      <br>
+  $\color{#8c0d14}\text{bunny-town}$
+      <br>
+  $\color{#b0444a}\text{liminal-titles}$
   </p>
   </summary>
 </details>
