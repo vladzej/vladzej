@@ -25,7 +25,10 @@
       <details>
         <summary>$\color{#641220}\text{about}$ $\color{#ae2529}\text{me}$</summary>
         <p>
-        he , it , she ᛝ any terms , no they them 
+        $\color{#bedbeb}\text{he , it , she ᛝ any terms , no they them}$
+          <br>
+          $\color{#641220}\text{makarov irl , c-link}$
+          <br>
         </p>
       </details>
       <img width="100%" alt="divider3" src="https://github.com/user-attachments/assets/d5b42f95-46a1-496b-a980-7dc94a3b8056" />
