@@ -57,7 +57,7 @@
   </p>
 </details>
       <p align="center">
-    $\color{#b78e99}\text{click stamps for links}$
+    $\color{#bedbeb}\text{click}$ $\color{#bab2bf}\text{stamps}$ $\color{#b3636b}\text{for}$ $\color{#ac171a}\text{links}$
      <div align="center">
       <p align="center">
   <a href="https://vladzej.straw.page">
