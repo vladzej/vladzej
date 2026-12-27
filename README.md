@@ -56,6 +56,8 @@
   $\color{#b0444a}\text{liminal-titles}$
   </p>
 </details>
+      <p align="center">
+    $\color{#b78e99}\text{click stamps for links}$
      <div align="center">
       <p align="center">
   <a href="https://vladzej.straw.page">
