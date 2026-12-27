@@ -40,24 +40,21 @@
           $\color{#b78e99}\text{ c-links, shippers, mw3, mw4}$
         </p>
       </details>
-      <img width="100%" alt="divider3" src="https://github.com/user-attachments/assets/d5b42f95-46a1-496b-a980-7dc94a3b8056" />
-    </td>
+      <details>
+        <summary>$\color{#bedbeb}\text{awards}$</summary>
+        $\color{#b78e99}\text{pt-everypony}$
+        $\color{#b0444a}\text(ponytown-collective}$
+        $\color{#8c0d14}\text{the-tempist}$
+        $\color{#5f1321}\text{pt-fandom}$
+        $\color{#8c0d14}\text{bunny-town}$
+        $\color{#b0444a}\text{liminal-titles}$
+      </details>
   </tr>
 </table>
   ‌
 <div align="center">
   <table>
     <tr>
-       <td align="center">
-        $\color{#6e6e6e}\textsf{𝓉he}$ $\color{#bfbfbf}\textsf{𝓂akarov}$<br />
-        $\color{#bfbfbf}\textsf{𝑜f}$ $\color{#6e6e6e}\textsf{𝓅onytown !}$<br />
-        $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/pt-everypony">@pt-everypony</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
-        $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/PonyTown-collective">@ponytown-collective</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
-        $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/THE-TEMPIST">@the-tempist</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
-        $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/pt-fandom">@pt-fandom</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
-        $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/Bunny-town">@bunny-town</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
-        $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/PT-LIMINAL-TITLES">@liminal-titles</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
-      </td>
       <td align="center">
 <td align="center">
   <a href="<img width="736" height="736" alt="Untitled180_20261218171026" src="https://github.com/user-attachments/assets/279a0be5-d10d-4bb6-b2bf-35871c49165d" />
@@ -65,15 +62,4 @@
   </a>
 </a>
 </a>
-        <br /><br />
-        <details>
-  <summary>$\color{#6e6e6e}\text{github's ive made}$</summary>
-  <br />
-
-  <a href="https://github.com/soapgaz">@soapgaz</a>
-<a href="https://github.com/comfyclothess">@comfyclothess</a>
-</details>
-      </td>
-    </tr>
-  </table>
-</div>
+      
