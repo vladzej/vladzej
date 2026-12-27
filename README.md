@@ -23,7 +23,10 @@
       <img width="100%" alt="divider4" src="https://github.com/user-attachments/assets/b446b757-86df-4f54-9ffa-bb6d6d7833e4" />
       <img width="60%" alt="ezgif com-gif-maker (2)" src="https://github.com/user-attachments/assets/df54cf80-ab4e-411f-b68d-ced552045156" />
       <details>
-        <summary>$\color{#521525}\text{about}$ $\color{#ae2529}\text{me}$</summary>
+        <summary>$\color{#641220}\text{about}$ $\color{#ae2529}\text{me}$</summary>
+        <p>
+        he , it , she ᛝ any terms , no they them 
+        </p>
       </details>
       <img width="100%" alt="divider3" src="https://github.com/user-attachments/assets/d5b42f95-46a1-496b-a980-7dc94a3b8056" />
     </td>
