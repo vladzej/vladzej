@@ -31,6 +31,10 @@
           <br>
           $\color{#b78e99}\text{makarov irl , c-link}$
           <br>
+          $\color{#b78e99}\text{check links for byi and dni}$
+          <br>
+          $\color{#b78e99}\text{dni makarov yumes, skins, kins, irls, c-links, shippers, mw3, mw4}$
+          <br>
         </p>
       </details>
       <img width="100%" alt="divider3" src="https://github.com/user-attachments/assets/d5b42f95-46a1-496b-a980-7dc94a3b8056" />
