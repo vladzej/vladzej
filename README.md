@@ -27,7 +27,7 @@
         <p>
         $\color{#b78e99}\text{he , it , she ᛝ any terms}$
           <br>
-          $\color{#b78e99}\text{no they them}$
+          $\color{#b78e99}\text{no they them ᛝ 14}$
           <br>
         $\color{#b78e99}\text{intj-t , unstable}$
           <br>
