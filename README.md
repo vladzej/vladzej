@@ -25,9 +25,9 @@
       <details>
         <summary>$\color{#641220}\text{about}$ $\color{#ae2529}\text{me}$</summary>
         <p>
-        $\color{#bedbeb}\text{he , it , she ᛝ any terms , no they them}$
+        $\color{#b78e99}\text{he , it , she ᛝ any terms , no they them}$
           <br>
-          $\color{#641220}\text{makarov irl , c-link}$
+          $\color{#b78e99}\text{makarov irl , c-link}$
           <br>
         </p>
       </details>
