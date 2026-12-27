@@ -20,8 +20,7 @@
   <img width="100%" alt="ezgif com-gif-maker (1)" src="https://github.com/user-attachments/assets/a66597c3-2cde-4133-bffb-89d840e442c0" />
 </td>
     <td align="center" width="50%">
-      <img alt="TEXT" width="90%" src="https://github.com/user-attachments/assets/82e73789-7970-4662-b339-ead6b8c33ac7" />
-      <br /><br />
+      <img width="736" height="414" alt="divider4" src="https://github.com/user-attachments/assets/62622b4a-477a-4263-b44f-7b50e26a81a5" />
       <p>
           <p align="center">
           $\color{#bfbfbf}\textsf{ઇ   makarov   }$ $\color{#6e6e6e}\textsf{  ᵎᵎ ⬚ 14  . c+h 𐑞}$<br />
@@ -38,6 +37,7 @@
        <p align="center">
       $\color{#bfbfbf}\textsf{𝔩𝔦𝔣𝔢}$ $\color{#6e6e6e}\textsf{𝔦𝔰 𝔶𝔬𝔲𝔯}$ $\color{#bfbfbf}\textsf{𝔭𝔲𝔫𝔦𝔰𝔥𝔪𝔢𝔫𝔱.”}$
       </p>
+      <img width="736" height="450" alt="divider3" src="https://github.com/user-attachments/assets/40eae175-1b7e-4fbe-8053-a6f9fad1f21a" />
         </sub>
       </p>
     </td>
