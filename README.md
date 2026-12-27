@@ -41,14 +41,17 @@
         </p>
       </details>
       <details>
-        <summary>$\color{#bedbeb}\text{awards}$</summary>
-        $\color{#b78e99}\text{pt-everypony}$
-        $\color{#b0444a}\text(ponytown-collective}$
-        $\color{#8c0d14}\text{the-tempist}$
-        $\color{#5f1321}\text{pt-fandom}$
-        $\color{#8c0d14}\text{bunny-town}$
-        $\color{#b0444a}\text{liminal-titles}$
-      </details>
+  <summary>$\color{#b0444a}\text{awards}$
+  <p>
+    <span style="color: #b78e99;">pt-everypony</span><br>
+    <span style="color: #b0444a;">ponytown-collective</span><br>
+    <span style="color: #8c0d14;">the-tempist</span><br>
+    <span style="color: #5f1321;">pt-fandom</span><br>
+    <span style="color: #8c0d14;">bunny-town</span><br>
+    <span style="color: #b0444a;">liminal-titles</span>
+  </p>
+  </summary>
+</details>
   </tr>
 </table>
   ‌
