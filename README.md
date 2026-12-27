@@ -17,14 +17,15 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img width="1022" height="780" alt="ezgif com-gif-maker (1)" src="https://github.com/user-attachments/assets/a66597c3-2cde-4133-bffb-89d840e442c0" />
-      <br /><br />
-      <p align="center">
-        <a href="https://vladzej.straw.page"><img alt="badge1" src="https://img.shields.io/badge/STRAWPAGE-000000?style=flat-square" /></a>
-        <a href="https://pronouns.cc/@kvifed"><img alt="badge3" src="https://img.shields.io/badge/PRONOUNS-000000?style=flat-square" /></a>
-        <a href="https://guns.lol/kvifed"><img alt="badge4" src="https://img.shields.io/badge/GUNS-000000?style=flat-square" /></a> 
-        <a href="https://vladzej.atabook.org"><img alt="badge5" src="https://img.shields.io/badge/ATABOOK-000000?style=flat-square" /></a> </p>
-    </td>
+  <img width="1022" height="780" alt="ezgif com-gif-maker (1)" src="https://github.com/user-attachments/assets/a66597c3-2cde-4133-bffb-89d840e442c0" />
+  <br /><br />
+  <p align="center">
+    <a href="https://vladzej.straw.page"><img alt="badge1" src="https://img.shields.io/badge/STRAWPAGE-000000?style=flat-square" /></a>
+    <a href="https://pronouns.cc/@kvifed"><img alt="badge3" src="https://img.shields.io/badge/PRONOUNS-000000?style=flat-square" /></a>
+    <a href="https://guns.lol/kvifed"><img alt="badge4" src="https://img.shields.io/badge/GUNS-000000?style=flat-square" /></a>
+    <a href="https://vladzej.atabook.org"><img alt="badge5" src="https://img.shields.io/badge/ATABOOK-000000?style=flat-square" /></a>
+  </p>
+</td>
     <td align="center" width="50%">
       <img alt="TEXT" width="90%" src="https://github.com/user-attachments/assets/82e73789-7970-4662-b339-ead6b8c33ac7" />
       <br /><br />
