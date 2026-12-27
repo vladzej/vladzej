@@ -25,7 +25,9 @@
       <details>
         <summary>$\color{#641220}\text{about}$ $\color{#ae2529}\text{me}$</summary>
         <p>
-        $\color{#b78e99}\text{he , it , she ᛝ any terms , no they them}$
+        $\color{#b78e99}\text{he , it , she ᛝ any terms}$
+          <br>
+          $\color{#b78e99}\text{no they them}$
           <br>
         $\color{#b78e99}\text{intj-t , unstable}$
           <br>
@@ -33,8 +35,9 @@
           <br>
           $\color{#b78e99}\text{check links for byi and dni}$
           <br>
-          $\color{#b78e99}\text{dni makarov yumes, skins, kins, irls, c-links, shippers, mw3, mw4}$
+          $\color{#b78e99}\text{dni makarov yumes, skins, kins, irls}$
           <br>
+          $\color{#b78e99}\text{ c-links, shippers, mw3, mw4}$
         </p>
       </details>
       <img width="100%" alt="divider3" src="https://github.com/user-attachments/assets/d5b42f95-46a1-496b-a980-7dc94a3b8056" />
