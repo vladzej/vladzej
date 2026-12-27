@@ -21,7 +21,7 @@
 </td>
     <td align="center" width="50%">
       <img width="100%" alt="divider4" src="https://github.com/user-attachments/assets/b446b757-86df-4f54-9ffa-bb6d6d7833e4" />
-      <img width="1500" height="500" alt="ezgif com-gif-maker (2)" src="https://github.com/user-attachments/assets/df54cf80-ab4e-411f-b68d-ced552045156" />
+      <img width="60%" alt="ezgif com-gif-maker (2)" src="https://github.com/user-attachments/assets/df54cf80-ab4e-411f-b68d-ced552045156" />
       <img width="100%" alt="divider3" src="https://github.com/user-attachments/assets/d5b42f95-46a1-496b-a980-7dc94a3b8056" />
     </td>
   </tr>
