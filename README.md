@@ -60,13 +60,13 @@
   <table>
     <tr>
       <td align="center">
-        <img width="220" alt="stamp1" src="https://github.com/user-attachments/assets/65cd9b0a-c071-4058-9350-f2500c4a151c" />
+        <img width="160" alt="stamp1" src="https://github.com/user-attachments/assets/65cd9b0a-c071-4058-9350-f2500c4a151c" />
       </td>
       <td align="center">
-        <img width="220" alt="stamp3" src="https://github.com/user-attachments/assets/0a0a05a3-291e-41d2-b367-df956c40d851" />
+        <img width="160" alt="stamp3" src="https://github.com/user-attachments/assets/0a0a05a3-291e-41d2-b367-df956c40d851" />
       </td>
       <td align="center">
-        <img width="220" alt="stamp2" src="https://github.com/user-attachments/assets/4d403d1a-68c4-40aa-b74e-015e53c02936" />
+        <img width="160" alt="stamp2" src="https://github.com/user-attachments/assets/4d403d1a-68c4-40aa-b74e-015e53c02936" />
       </td>
     </tr>
   </table>
