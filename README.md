@@ -17,7 +17,7 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img alt="GRAPHIC (2)" width="85%" src="https://github.com/user-attachments/assets/1c90e021-13c2-4410-9025-2fcbbae27401" />
+      <img width="1022" height="780" alt="ezgif com-gif-maker (1)" src="https://github.com/user-attachments/assets/a66597c3-2cde-4133-bffb-89d840e442c0" />
       <br /><br />
       <p align="center">
         <a href="https://vladzej.straw.page"><img alt="badge1" src="https://img.shields.io/badge/STRAWPAGE-000000?style=flat-square" /></a>
