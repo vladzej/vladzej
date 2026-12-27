@@ -20,27 +20,13 @@
   <img width="100%" alt="ezgif com-gif-maker (1)" src="https://github.com/user-attachments/assets/a66597c3-2cde-4133-bffb-89d840e442c0" />
 </td>
     <td align="center" width="50%">
-      <img width="736" height="414" alt="divider4" src="https://github.com/user-attachments/assets/62622b4a-477a-4263-b44f-7b50e26a81a5" />
-      <p>
-          <p align="center">
-          $\color{#bfbfbf}\textsf{ઇ   makarov   }$ $\color{#6e6e6e}\textsf{  ᵎᵎ ⬚ 14  . c+h 𐑞}$<br />
-          </p>
-      <p>
-        <p align="center">
-        $\color{#6e6e6e}\textsf{꒡ ͝‎  he}$ $\color{#bfbfbf}\textsf{it}$ $\color{#6e6e6e}\textsf{she. NO they/them.   ͝‎ ꒡}$<br />
-      </p>
-      <p>
-        <p align="center">
-        $\color{#bfbfbf}\textsf{“𝔶𝔬𝔲𝔯 𝔢𝔵𝔦𝔰𝔱𝔢𝔫𝔠𝔢}$ $\color{#6e6e6e}\textsf{𝔴𝔞𝔰}$ $\color{#bfbfbf}\textsf{𝔞 𝔠𝔯𝔦𝔪𝔢.}$<br />
-      </p>
-      <p>
-       <p align="center">
-      $\color{#bfbfbf}\textsf{𝔩𝔦𝔣𝔢}$ $\color{#6e6e6e}\textsf{𝔦𝔰 𝔶𝔬𝔲𝔯}$ $\color{#bfbfbf}\textsf{𝔭𝔲𝔫𝔦𝔰𝔥𝔪𝔢𝔫𝔱.”}$
-      </p>
-      <img width="736" height="450" alt="divider3" src="https://github.com/user-attachments/assets/40eae175-1b7e-4fbe-8053-a6f9fad1f21a" />
-        </sub>
-      </p>
-    </td>
+  <img width="1500" height="500" alt="divider4" src="https://github.com/user-attachments/assets/b446b757-86df-4f54-9ffa-bb6d6d7833e4" />
+  <p align="center">$\color{#bfbfbf}\textsf{ઇ   makarov   }$ $\color{#6e6e6e}\textsf{  ᵎᵎ ⬚ 14  . c+h 𐑞}$</p>
+  <p align="center">$\color{#6e6e6e}\textsf{꒡ ͝‎  he}$ $\color{#bfbfbf}\textsf{it}$ $\color{#6e6e6e}\textsf{she. NO they/them.   ͝‎ ꒡}$</p>
+  <p align="center">$\color{#bfbfbf}\textsf{“𝔶𝔬𝔲𝔯 𝔢𝔵𝔦𝔰𝔱𝔢𝔫𝔠𝔢}$ $\color{#6e6e6e}\textsf{𝔴𝔞𝔰}$ $\color{#bfbfbf}\textsf{𝔞 𝔠𝔯𝔦𝔪𝔢.}$</p>
+  <p align="center">$\color{#bfbfbf}\textsf{𝔩𝔦𝔣𝔢}$ $\color{#6e6e6e}\textsf{𝔦𝔰 𝔶𝔬𝔲𝔯}$ $\color{#bfbfbf}\textsf{𝔭𝔲𝔫𝔦𝔰𝔥𝔪𝔢𝔫𝔱.”}$</p>
+ <img width="1500" height="500" alt="divider3" src="https://github.com/user-attachments/assets/d5b42f95-46a1-496b-a980-7dc94a3b8056" />
+</td>
   </tr>
 </table>
   ‌
