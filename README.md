@@ -20,11 +20,9 @@
   <img width="100%" alt="ezgif com-gif-maker (1)" src="https://github.com/user-attachments/assets/a66597c3-2cde-4133-bffb-89d840e442c0" />
 </td>
     <td align="center" width="50%">
-  <img width="1500" height="500" alt="divider4" src="https://github.com/user-attachments/assets/b446b757-86df-4f54-9ffa-bb6d6d7833e4" />
-  <div align="center">
-  </div>
-  <img width="1500" height="500" alt="divider3" src="https://github.com/user-attachments/assets/d5b42f95-46a1-496b-a980-7dc94a3b8056" />
-</td>
+      <img width="100%" alt="divider4" src="https://github.com/user-attachments/assets/b446b757-86df-4f54-9ffa-bb6d6d7833e4" />
+      <img width="100%" alt="divider3" src="https://github.com/user-attachments/assets/d5b42f95-46a1-496b-a980-7dc94a3b8056" />
+    </td>
   </tr>
 </table>
   ‌
