@@ -60,26 +60,17 @@
   <table>
     <tr>
       <td align="center">
-        <img width="160" alt="stamp1" src="https://github.com/user-attachments/assets/65cd9b0a-c071-4058-9350-f2500c4a151c" />
+        <img width="60" alt="stamp1" src="https://github.com/user-attachments/assets/65cd9b0a-c071-4058-9350-f2500c4a151c" />
       </td>
       <td align="center">
-        <img width="160" alt="stamp3" src="https://github.com/user-attachments/assets/0a0a05a3-291e-41d2-b367-df956c40d851" />
+        <img width="60" alt="stamp3" src="https://github.com/user-attachments/assets/0a0a05a3-291e-41d2-b367-df956c40d851" />
       </td>
       <td align="center">
-        <img width="160" alt="stamp2" src="https://github.com/user-attachments/assets/4d403d1a-68c4-40aa-b74e-015e53c02936" />
+        <img width="60" alt="stamp2" src="https://github.com/user-attachments/assets/4d403d1a-68c4-40aa-b74e-015e53c02936" />
       </td>
     </tr>
   </table>
 </div>
+      <img width="1500" height="500" alt="divider3" src="https://github.com/user-attachments/assets/1e9360ae-da2b-47ca-8d58-8e87c44900d0" />
+
   ‌
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-<td align="center">
-  <a href="<img width="736" height="736" alt="Untitled180_20261218171026" src="https://github.com/user-attachments/assets/279a0be5-d10d-4bb6-b2bf-35871c49165d" />
-    <img width="300" alt="friends" src="https://github.com/user-attachments/assets/253296b0-9ba2-4ce7-bebb-feb567f3ba79" />
-  </a>
-</a>
-</a>
-      
