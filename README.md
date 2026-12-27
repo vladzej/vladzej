@@ -33,16 +33,14 @@
 <div align="center">
   <table>
     <tr>
-      <td align="center">
-        $\color{#6e6e6e}\textsf{𝓉he}$ $\color{#bfbfbf}\textsf{𝓂akarov}$<br />
-        $\color{#bfbfbf}\textsf{𝑜f}$ $\color{#6e6e6e}\textsf{𝓅onytown !}$<br />
-        $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/pt-everypony">@pt-everypony</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
-        $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/PonyTown-collective">@ponytown-collective</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
-        $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/THE-TEMPIST">@the-tempist</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
-        $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/pt-fandom">@pt-fandom</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
-        $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/Bunny-town">@bunny-town</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
-        $\color{#bfbfbf}\textsf{〔◡◡}$ <a href="https://github.com/PT-LIMINAL-TITLES">@liminal-titles</a> $\color{#bfbfbf}\textsf{‿ノ ˙}$<br />
-      </td>
+      <td align="center" width="50%">
+<img width="736" height="414" alt="divider4" src="https://github.com/user-attachments/assets/62622b4a-477a-4263-b44f-7b50e26a81a5" />
+<p align="center">$\color{#bfbfbf}\textsf{ઇ   makarov   }$ $\color{#6e6e6e}\textsf{  ᵎᵎ ⬚ 14  . c+h 𐑞}$</p>
+<p align="center">$\color{#6e6e6e}\textsf{꒡ ͝‎  he}$ $\color{#bfbfbf}\textsf{it}$ $\color{#6e6e6e}\textsf{she. NO they/them.   ͝‎ ꒡}$</p>
+<p align="center">$\color{#bfbfbf}\textsf{“𝔶𝔬𝔲𝔯 𝔢𝔵𝔦𝔰𝔱𝔢𝔫𝔠𝔢}$ $\color{#6e6e6e}\textsf{𝔴𝔞𝔰}$ $\color{#bfbfbf}\textsf{𝔞 𝔠𝔯𝔦𝔪𝔢.}$</p>
+<p align="center">$\color{#bfbfbf}\textsf{𝔩𝔦𝔣𝔢}$ $\color{#6e6e6e}\textsf{𝔦𝔰 𝔶𝔬𝔲𝔯}$ $\color{#bfbfbf}\textsf{𝔭𝔲𝔫𝔦𝔰𝔥𝔪𝔢𝔫𝔱.”}$</p>
+<img width="736" height="450" alt="divider3" src="https://github.com/user-attachments/assets/40eae175-1b7e-4fbe-8053-a6f9fad1f21a" />
+</td>
       <td align="center">
 <td align="center">
   <a href="<img width="736" height="736" alt="Untitled180_20261218171026" src="https://github.com/user-attachments/assets/279a0be5-d10d-4bb6-b2bf-35871c49165d" />
