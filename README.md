@@ -41,7 +41,7 @@
         </p>
       </details>
       <details>
-  <summary>$\color{#b0444a}\text{awards}$
+  <summary>$\color{#b0444a}\text{awards}$</summary>
     <p>
   $\color{#b78e99}\text{pt-everypony}$
       <br>
