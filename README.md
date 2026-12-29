@@ -6,7 +6,7 @@
   $\color{#b3636b}\textsf{DNI MAKAROV MW3-MW4, KINS, YUMES, SHIPPERS, C-LINKS, SKINS, IRLS ESPECIALLY YUMES MY GOD RESPECT A DNI}$
 <p align="center">
   <p align="center">
-  $\color{#bab2bf}\textsf{IWC cod yumes. DO NOT TALK TO ME ABOUT YOUR "YUME". YOU WILL BE BLOCKED.}$
+  $\color{#bab2bf}\textsf{IWC cod yumes. DO NOT TALK TO ME ABOUT YOUR "YUME".}$
     
 <p align="center">
   <img alt="ezgif com-gif-maker" width="1500" src="https://github.com/user-attachments/assets/99506d17-fac7-43f6-9528-e5bda4a98a89" />
