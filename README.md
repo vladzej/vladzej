@@ -1,7 +1,8 @@
 <p align="center">
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=vladzej&label=inner%20circle%20.&color=bfe1f0&base=500" />
 </p>
-  
+
+  <p align="center">
   $\color{#b3636b}\textsf{DNI MAKAROV MW3-MW4, KINS, YUMES, SHIPPERS, C-LINKS, SKINS, IRLS ESPECIALLY YUMES MY GOD RESPECT A DNI}$
 <p align="center">
   <p align="center">
