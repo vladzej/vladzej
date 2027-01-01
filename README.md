@@ -78,9 +78,7 @@
 </div>
 </table>
 
-<p align="center">
 ![hi](https://github.com/user-attachments/assets/1b1ea3b9-6207-4754-a5b0-d7085ed81727)
-</p>
 <p align="center">
 $\color{#bab2bf}\text{look at that sexy man}$
 </p>
