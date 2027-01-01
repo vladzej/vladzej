@@ -59,8 +59,9 @@
     $\color{#b78e99}\text{pt-friendships}$
   </p>
 </details>
-      <p align="center">
-    $\color{#bedbeb}\text{click}$ $\color{#bab2bf}\text{stamps}$ $\color{#b3636b}\text{for}$ $\color{#ac171a}\text{links}$
+     <p align="center">
+  $\color{#bedbeb}\text{click}$ $\color{#bab2bf}\text{stamps}$ $\color{#b3636b}\text{for}$ $\color{#ac171a}\text{links}$
+</p>
      <div align="center">
       <p align="center">
   <a href="https://vladzej.straw.page">
@@ -77,6 +78,6 @@
 </div>
 </table>
 
-<p align="center">
-  <img width="736" height="566" alt="hi" src="https://github.com/user-attachments/assets/1b1ea3b9-6207-4754-a5b0-d7085ed81727" />
-</p>
+<div align="center">
+<img width="736" height="566" alt="hi" src="https://github.com/user-attachments/assets/1b1ea3b9-6207-4754-a5b0-d7085ed81727" />
+</div>
