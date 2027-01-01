@@ -73,8 +73,9 @@
     <img width="95" alt="stamp3" src="https://github.com/user-attachments/assets/0a0a05a3-291e-41d2-b367-df956c40d851" />
   </a>
 </p>
-</div>
 <img width="100%" alt="divider3" src="https://github.com/user-attachments/assets/a01b15e8-9ca0-4200-b0a3-707f255dd90f" />
+</div>
+
 <br>
   
 <br />
