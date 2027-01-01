@@ -77,5 +77,6 @@
 <img width="100%" alt="divider3" src="https://github.com/user-attachments/assets/a01b15e8-9ca0-4200-b0a3-707f255dd90f" />
 <br>
   
-<img width="736" height="566" alt="hi" src="https://github.com/user-attachments/assets/1b1ea3b9-6207-4754-a5b0-d7085ed81727" />
-
+<p align="center">
+  <img width="736" height="566" alt="hi" src="https://github.com/user-attachments/assets/1b1ea3b9-6207-4754-a5b0-d7085ed81727" />
+</p>
