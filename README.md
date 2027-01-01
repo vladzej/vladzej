@@ -78,6 +78,5 @@
 </div>
 </table>
 
-<div align="center">
-<img width="736" height="566" alt="hi" src="https://github.com/user-attachments/assets/1b1ea3b9-6207-4754-a5b0-d7085ed81727" />
-</div>
+![hi](https://github.com/user-attachments/assets/1b1ea3b9-6207-4754-a5b0-d7085ed81727)
+
