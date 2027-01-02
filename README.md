@@ -70,7 +70,7 @@
   <a href="https://vladzej.atabook.org/">
     <img width="95" alt="stamp2" src="https://github.com/user-attachments/assets/4d403d1a-68c4-40aa-b74e-015e53c02936" />
   </a>
-  <a href="https://pronouns.cc/@kvifed">
+  <a href="https://rentry.co/vladzej">
     <img width="95" alt="stamp3" src="https://github.com/user-attachments/assets/0a0a05a3-291e-41d2-b367-df956c40d851" />
   </a>
 </p>
